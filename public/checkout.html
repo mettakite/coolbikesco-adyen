@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout · {{ product_name }} · CoolBikesCo</title>
+  <link rel="stylesheet" href="https://checkoutshopper-test.adyen.com/checkoutshopper/sdk/6.46.0/adyen.css">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header><a href="/">CoolBikesCo</a><span class="muted">Checkout</span></header>
+  <main class="checkout">
+    <section class="summary">
+      <h2>{{ product_name }}</h2>
+      <p class="price">{{ product_price }}</p>
+      <p class="muted">Ships from Utrecht. Test environment: no money moves.</p>
+      <h3>Session</h3>
+      <pre class="log" id="session-log">Creating session…</pre>
+      <h3>Result</h3>
+      <pre class="log" id="result-log">—</pre>
+    </section>
+    <section>
+      <div id="dropin"></div>
+    </section>
+  </main>
+  <script>
+    window.CBC = { clientKey: "{{ client_key }}", productId: "{{ product_id }}" };
+  </script>
+  <script src="https://checkoutshopper-test.adyen.com/checkoutshopper/sdk/6.46.0/adyen.js"></script>
+  <script src="/static/checkout.js"></script>
+</body>
+</html>

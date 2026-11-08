@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finishing your payment · CoolBikesCo</title>
+  <link rel="stylesheet" href="https://checkoutshopper-test.adyen.com/checkoutshopper/sdk/6.46.0/adyen.css">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header><a href="/">CoolBikesCo</a><span class="muted">Back from your bank</span></header>
+  <main>
+    <h1>Finishing your payment</h1>
+    <pre class="log" id="log">Checking with Adyen…</pre>
+    <p><a href="/">Back to the shop</a></p>
+  </main>
+  <script>
+    window.CBC = { clientKey: "{{ client_key }}", sessionId: "{{ session_id }}", redirectResult: "{{ redirect_result }}" };
+  </script>
+  <script src="https://checkoutshopper-test.adyen.com/checkoutshopper/sdk/6.46.0/adyen.js"></script>
+  <script src="/static/redirect.js"></script>
+</body>
+</html>
