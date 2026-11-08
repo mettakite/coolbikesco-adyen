@@ -40,7 +40,9 @@ Webhooks need a public URL - to set it up:
 ## Test cards and iDEAL
 
 - Cards: Adyen's [Test card numbers](https://docs.adyen.com/development-resources/test-cards-and-credentials/test-card-numbers). Use the exact expiry listed with the card; a plausible future date is refused as `DECLINED Expiry Incorrect`.
-- iDEAL: in the bank list, choose the test issuer `TESTNL2A`, then pick an outcome. It's on Adyen's [alternative payment method credentials](https://docs.adyen.com/development-resources/test-cards-and-credentials/alternative-payment-method-credentials) page, which also warns that the iDEAL test environment is unreliable.
+- iDEAL: in the bank list, choose the test issuer `TESTNL2A`, then pick an outcome.
+  - See Adyen's [Alternative payment method credentials](https://docs.adyen.com/development-resources/test-cards-and-credentials/alternative-payment-method-credentials) article for details.
+  - Please note, as stated in Adyen's article, the iDEAL test environment is unreliable.
 
 ## How it was built
 
